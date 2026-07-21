@@ -6,3 +6,4 @@ __pycache__/
 uploaded_videos/
 split_segments/
 transcript_history/
+.gitignore
