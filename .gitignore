@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+uploaded_videos/
+split_segments/
+transcript_history/
